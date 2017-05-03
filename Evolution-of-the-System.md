@@ -21,11 +21,17 @@ After eliminating the ideas that were not feasible due to time and resource cons
 *	Alarm
 *	A way to control the system
 
+# Individual Components
 The next step in the process was to get the individual components working.  
-Ultra sonic
-PIR
-A Way to Control the System
-Alarm
+## UltraSonic
+The ultra sonic sensor does in the system (Jake)
+## PIR
+## A Way to Control the System
+The key pad does in the system(Jake)
+## Alarm
+How does it get turned on and off (Jake)
+##LCD Display
+
 
 After each individual component was working, the next step was to figure out a way for each component to act like a system.
 RF Communication
