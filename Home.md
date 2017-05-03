@@ -16,7 +16,7 @@
 * LCD Screen
 
 
-**Masterminds**
+### Masterminds
 * Jake Brumfield
 * Ashley Youngwirth
 * Amanda Ryerse
