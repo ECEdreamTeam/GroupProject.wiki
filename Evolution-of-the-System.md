@@ -26,14 +26,17 @@ After eliminating the ideas that were not feasible due to time and resource cons
 # Individual Components
 The next step in the process was to get the individual components working.  
 ## UltraSonic
-The ultra sonic sensor does in the system (Jake)
+There are two ultrasonic sensors in our project. We originally planned for two stationary ultrasonic sensors; however, we  now have one stationary and one moving. Both ultrasonic sensors will constantly be reading in data and only sending it through the RF communications when there is an abnormal object detected. For example, the data being determined is either a "1" or a "0" based on detected abnormal movements. The ultrasonic sensors are connected to their own individual micro-controller because the need to be placed at strategic locations in the room. The ultrasonic sensor that will be moving in a sweeping motion will give our security system more credibility to detect a burglary because it can scan the majority of any room. The reason behind the sweeping ultrasonic sensor is because the chips only have a 15 degree range and the sweeping motion can now cover the majority of the room. 
+
 
 (insert picture of ultrasonic component of the system)
 ## PIR
 The PIR system does what in the system(Amanda)
 (insert picture of PIR component of the system)
 ## A Way to Control the System
-The key pad does in the system(Jake)
+The most efficient way to control the system is through a keypad. The keypad is a 4x4 set of numbers, letters, and symbols. The keypad used in the security system has 8 signal pins the connect to the micro controller. 4 pins are for the columns of the keypad and the other 4 pins are for the rows. Do to the lack of digital pins on the Arduino Uno, we eliminated a row and column to our keypad (opening up 2 more digital pins). 
+
+The keypad acts as the main unit to our home security system because it controls the data received. When the system is "unlocked", the RF communications are turned off. When the security system is alarmed, the data can be received. The way to make this work is having a password hard coded in advance.  
 
 (insert picture of keypad component of the system)
 ## Alarm
