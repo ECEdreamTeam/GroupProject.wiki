@@ -1,1 +1,0 @@
-put info about bluetooth here
