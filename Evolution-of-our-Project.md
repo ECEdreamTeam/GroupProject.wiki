@@ -30,10 +30,10 @@ Alarm
 After each individual component was working, the next step was to figure out a way for each component to act like a system.
 RF Communication
 
-Constraints:
-Not enough pins in the Arduino
-Time
-Financial Resources – couldn’t make it look pretty
+Constraints:  
+Not enough pins in the Arduino  
+Time  
+Financial Resources – couldn’t make it look pretty  
 
 
 ... carry on
