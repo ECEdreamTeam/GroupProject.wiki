@@ -43,7 +43,8 @@ The keypad acts as the main unit to our home security system because it controls
 How does it get turned on and off (Jake)
 
 (insert picture of alarm of the system)
-##LCD Display
+
+## LCD Display
 what does the LCD Display do in the system (Jake)
 
 (insert picture of LCD component of the system)
@@ -53,7 +54,7 @@ After each individual component was working, the next step was to figure out a w
 ## RF Communication
 The system uses nRF24L01+ (RF24) radio frequency communication transceivers to relay data from individual components (PIR and Ultrasonic sensors) to a master unit. Each sensor requires an RF24 module, as does the master component. The each of the sensors communicate over unique pipes, sending a unique data pair to the master module. The master listens to all pipes and decides the threat of motion based on the values received. 
 
-Each slave component uses a pair of int values to notify the master of their current state. The stationary ultrasonic sensor uses a 0 to designate no threat and a 1 to designate a threat. The sweeping ultrasonic uses 2 and 3 for no threat and threat. The PIR sensor uses 4 and 5 for no threat and threat. The slave module is constantly listening on all three pipes. When a data value is received, th
+Each slave component uses a pair of int values to notify the master of their current state. The stationary ultrasonic sensor uses a 0 to designate no threat and a 1 to designate a threat. The sweeping ultrasonic uses 2 and 3 for no threat and threat. The PIR sensor uses 4 and 5 for no threat and threat. The slave module is constantly listening on all three pipes. When a data value is received, the...
 (insert picture of master component of the system)
 
 # Constraints:  
