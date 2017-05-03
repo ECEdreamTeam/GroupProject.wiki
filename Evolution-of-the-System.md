@@ -1,4 +1,4 @@
-# Brainstorming and Initial Ideas
+# Brainstorming and Initial Ideas  
 When presented with the group project idea, we were very intrigued by what type of project we could do. We were all interested in the idea of a security system, although we were not entirely sure how we wanted to execute this idea yet. After some brainstorming we created a list of items that all security systems should have. These included the following list.
  * Radar (ultrasonic)
  * Motion detector
@@ -51,7 +51,9 @@ what does the LCD Display do in the system (Jake)
 # System Interactions
 After each individual component was working, the next step was to figure out a way for each component to act like a system.
 ## RF Communication
-RF in the system receives information from each slave component etc, 
+The system uses nRF24L01+ (RF24) radio frequency communication transceivers to relay data from individual components (PIR and Ultrasonic sensors) to a master unit. Each sensor requires an RF24 module, as does the master component. The each of the sensors communicate over unique pipes, sending a unique data pair to the master module. The master listens to all pipes and decides the threat of motion based on the values received. 
+
+Each slave component uses a pair of int values to notify the master of their current state. The stationary ultrasonic sensor uses a 0 to designate no threat and a 1 to designate a threat. The sweeping ultrasonic uses 2 and 3 for no threat and threat. The PIR sensor uses 4 and 5 for no threat and threat. The slave module is constantly listening on all three pipes. When a data value is received, th
 (insert picture of master component of the system)
 
 # Constraints:  
