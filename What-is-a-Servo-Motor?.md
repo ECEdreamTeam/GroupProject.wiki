@@ -3,3 +3,4 @@ The servo motor can be interfaced with the microcontroller, Arduino Uno. Its rol
 The Servo motor uses 3 pins to control its functions. It requires a power supply pin, ground pin, and a signal pin that goes to the microcontroller. The servo motor needs a 5V power supply to it to function properly. The servo motor is controlled by a pulse width modulation(PWM), which is broken down into three subcategories. There is a minimum pulse, maximum pulse, and a repetitive pulse rate for the servo motor to control movements. The way it works is with a positioning shaft and gears. The positioning shaft is adjusted by the pulses sent through the signal wires, which is expected roughly every 20ms. 
 
 
+![](https://haroonwardak1995.files.wordpress.com/2016/06/servo-motor.png)
