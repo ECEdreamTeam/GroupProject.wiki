@@ -46,7 +46,7 @@ The alarm is based on the keypad, 2 ultrasonic sensors, and a PR sensor. The 2 u
 
 ## LCD Display
 Liquid Crystal Display
-what does the LCD Display do in the system (Jake)
+The LCD screen is programmed to display one of two messages: "Door open" or "Door closed". The message that gets outputted is dependent upon data received from the ultrasonic sensor. The ultrasonic sensor is aimed at the door and has a certain threshold assigned to it to determine when the door is closed and when it is opened, in this case the threshold is 56 inches. Meaning that the distance to the door (when it is shut) from the sensor is 56 inches. So when the door is opened that distance will decrease alerting the arduino to output a high signal to the LCD screen to display the "Door open" message. Otherwise it will output a low signal to the arduino causing the "Door closed" message to be displayed on screen. Ideally we would attach an LCD to all of the sensor nodes that way the owner of the system would be able to see the state that all the nodes are in. 
 
 ![screen](https://github.com/ECEdreamTeam/GroupProject/blob/master/Pics/lcdScreen.JPG)
 
