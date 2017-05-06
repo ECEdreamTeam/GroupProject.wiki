@@ -65,6 +65,5 @@ Each slave component uses a pair of int values to notify the master of their cur
 ![Master Unit](https://github.com/ECEdreamTeam/GroupProject/blob/master/Pics/master.jpg)
 
 # Constraints:  
-Not enough pins in the Arduino  
-Time  
-Financial Resources – couldn’t make it look pretty  
+The biggest constraint that we had to work with was the number of digital I/O pins available on the arduino. This greatly limited the number of sensors that  we were able to include in our system. Another challenge we faced was wanting to use an ethernet shield so that we could send out a tweet when the alarm system went off. However, this interfered with the RF communication between the arduinos so we were not able to implement it. Our last limitation was our financial resources. Seeing as we had to rely on our own budget we were not able to make the system as aesthetically appealing as we would have liked. 
+ 
