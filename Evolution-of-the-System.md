@@ -57,7 +57,7 @@ The system uses nRF24L01+ (RF24) radio frequency communication transceivers to r
 
 Each slave component uses a pair of int values to notify the master of their current state. The stationary ultrasonic sensor uses a 0 to designate no threat and a 1 to designate a threat. The sweeping ultrasonic uses 2 and 3 for no threat and threat. The PIR sensor uses 4 and 5 for no threat and threat. The slave module is constantly listening on all three pipes. When a data value is received, the master identifies it and sets one of two flags high or low based on a bit of logic. If one of the ultrasonic sensors sends a positive reading, then a "caution" flag is raised. If the PIR sensor sends a positive reading, and the "caution" flag is high, then a "threat" flag is raised. If any of the sensors sends a negative, then the flags are lowered. The piezo buzzer sounds when the "threat" flag is high.
 
-[https://github.com/ECEdreamTeam/GroupProject/blob/master/pics/master.jpg]
+![Master Unit](https://github.com/ECEdreamTeam/GroupProject/blob/master/pics/master.jpg)
 
 # Constraints:  
 Not enough pins in the Arduino  
