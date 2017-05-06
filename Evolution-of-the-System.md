@@ -35,14 +35,17 @@ Ultrasonic with Servo Motor
 ![Ultrasonic with Servo](https://github.com/ECEdreamTeam/GroupProject/blob/master/Pics/UltraServo.JPG)
 
 ## PIR
-The PIR system does what in the system(Amanda)
+The PIR sensor in the JAAZ security system is another tool to determine if an intruder is in the home.  The PIR sensor faces the door and detects if there is motion by detecting changes in heat.  If motion is detected, an LED will light up indicating motion is detected.  Additionally, the Arduino will output a high (in this case a 5) through RF communication to the main unit alerting that motion was detected.  If motion is not detected, the system outputs a low (in this case a 4) to the unit alerting that no motion has been detected.  
+
 ![PIR](https://github.com/ECEdreamTeam/GroupProject/blob/master/Pics/PIRsensor.JPG)
+
 ## A Way to Control the System
 The most efficient way to control the system is through a keypad. The keypad is a 4x4 set of numbers, letters, and symbols. The keypad used in the security system has 8 signal pins the connect to the micro controller. 4 pins are for the columns of the keypad and the other 4 pins are for the rows. Do to the lack of digital pins on the Arduino Uno, we eliminated a row and column to our keypad (opening up 2 more digital pins). 
 
 The keypad acts as the main unit to our home security system because it controls the data received. When the system is "unlocked", the RF communications are turned off. When the security system is alarmed, the data can be received. The way to make this work is having a password hard coded in advance.  
 
 ![keypad](https://github.com/ECEdreamTeam/GroupProject/blob/master/Pics/mainZoomed.JPG)
+
 ## Alarm
 The alarm is based on the keypad, 2 ultrasonic sensors, and a PR sensor. The 2 ultrasonic sensors and PR sensor are put in different locations all around the room and use RF transmitters and receivers to communicate with one another. The sensors are constantly sending data to the main micro controller that holds the keypad and piezo speaker. The rule behind our security system is prioritizing the sensors. The ultrasonic sensors will act as a caution warning to the main unit (Arduino Uno). Once the caution warning is set, the PR sensor must detect abnormal activity for the alarm to turn on. The alarm will remain on while there are at least two sensors detecting motion. The buzzer will turn off and send a tweet once there is no more motion detected on more than one sensor. 
 
@@ -67,6 +70,3 @@ Each slave component uses a pair of int values to notify the master of their cur
 Not enough pins in the Arduino  
 Time  
 Financial Resources – couldn’t make it look pretty  
-
-
-... carry on
