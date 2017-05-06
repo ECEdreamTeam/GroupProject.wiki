@@ -30,6 +30,7 @@ There are two ultrasonic sensors in our project. We originally planned for two s
 
 Stationary Ultrasonic
 ![stationary ultra](https://github.com/ECEdreamTeam/GroupProject/blob/master/Pics/Ultra.JPG)
+
 Ultrasonic with Servo Motor
 ![Ultrasonic with Servo](https://github.com/ECEdreamTeam/GroupProject/blob/master/Pics/UltraServo.JPG)
 
