@@ -42,7 +42,7 @@ The keypad acts as the main unit to our home security system because it controls
 ## Alarm
 The alarm is based on the keypad, 2 ultrasonic sensors, and a PR sensor. The 2 ultrasonic sensors and PR sensor are put in different locations all around the room and use RF transmitters and receivers to communicate with one another. The sensors are constantly sending data to the main micro controller that holds the keypad and piezo speaker. The rule behind our security system is prioritizing the sensors. The ultrasonic sensors will act as a caution warning to the main unit (Arduino Uno). Once the caution warning is set, the PR sensor must detect abnormal activity for the alarm to turn on. The alarm will remain on while there are at least two sensors detecting motion. The buzzer will turn off and send a tweet once there is no more motion detected on more than one sensor. 
 
-(insert picture of alarm of the system)
+![sensor](https://github.com/ECEdreamTeam/GroupProject/blob/master/Pics/mainSensor.JPG)
 
 ## LCD Display
 Liquid Crystal Display
