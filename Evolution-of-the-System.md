@@ -48,7 +48,7 @@ The alarm is based on the keypad, 2 ultrasonic sensors, and a PR sensor. The 2 u
 Liquid Crystal Display
 what does the LCD Display do in the system (Jake)
 
-(insert picture of LCD component of the system)
+![screen](https://github.com/ECEdreamTeam/GroupProject/blob/master/Pics/lcdScreen.JPG)
 
 # System Interactions
 After each individual component was working, the next step was to figure out a way for each component to act like a system.
