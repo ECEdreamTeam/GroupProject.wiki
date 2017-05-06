@@ -4,3 +4,5 @@ Everything emits radiation, the hotter something is, the more radiation somethin
 
 The sensing element is the RE 200B. It can detect levels of infrared radiation of wavelengths in a band around 10 microns. It operates the best at a temperature of -20 ˚C to +70 ˚C and with a voltage between 3 and 10 V. There are two parts to the sensor, designed to cancel each other out. When a heat source hits one part of the sensor, it causes a change in the two parts. An output that is high. When the heat source leaves the area, it causes the two parts of the sensor to revert back to the same (low). This is what the sensor reads and how it can tell if there is motion detected.
 
+![PIR Sensor](https://github.com/ECEdreamTeam/GroupProject/blob/master/Pics/sensor%20pic.jpg)
+
