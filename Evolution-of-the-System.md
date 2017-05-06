@@ -29,7 +29,7 @@ The next step in the process was to get the individual components working.
 There are two ultrasonic sensors in our project. We originally planned for two stationary ultrasonic sensors; however, we  now have one stationary and one moving. Both ultrasonic sensors will constantly be reading in data and only sending it through the RF communications when there is an abnormal object detected. For example, the data being determined is either a "1" or a "0" based on detected abnormal movements. The ultrasonic sensors are connected to their own individual micro-controller because the need to be placed at strategic locations in the room. The ultrasonic sensor that will be moving in a sweeping motion will give our security system more credibility to detect a burglary because it can scan the majority of any room. The reason behind the sweeping ultrasonic sensor is because the chips only have a 15 degree range and the sweeping motion can now cover the majority of the room. 
 
 
-(insert picture of ultrasonic component of the system)
+![stationary ultra](https://github.com/ECEdreamTeam/GroupProject/blob/master/Pics/Ultra.JPG)
 ## PIR
 The PIR system does what in the system(Amanda)
 (insert picture of PIR component of the system)
