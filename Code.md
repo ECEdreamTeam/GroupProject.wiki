@@ -200,3 +200,101 @@ Here is the code for the master unit. In this code, you will be able to follow a
 
 # PIPE 1
 
+Here in pipe 1, the code worked with the ultrasonic sensor that send data through the RF24. Pipe 1 also included data that was sent over to another arduino to recognize if the door was open or not. This code was specifically hard coded and customized for the house in which JAAZ was demoed in. The door was approximately 4 feet away from the sensor. The code constantly was sending data through the RF transmitter and to the other micro controller that was in charge of the LCD display. 
+
+    #include <SPI.h>
+    #include "RF24.h"
+
+    RF24 radio(7,8);
+
+    const uint64_t pipe1 = 0xE8E8F0F0E1LL;
+    const int trigPin = 4;
+    const int echoPin = 5;
+
+    int data;
+    int doorPin = 3;
+
+
+    void setup() {
+      Serial.begin(9600);
+      radio.begin();
+      radio.setChannel(108); 
+      radio.openWritingPipe(pipe1); 
+      pinMode(trigPin, OUTPUT);
+      pinMode(echoPin, INPUT);
+      pinMode(doorPin, OUTPUT);
+    }
+
+    void loop() {
+      long duration, inches, cm;
+  
+      digitalWrite(trigPin, LOW);
+      delayMicroseconds(2);
+      digitalWrite(trigPin, HIGH);
+      delayMicroseconds(10);
+      digitalWrite(trigPin, LOW);
+
+      duration = pulseIn(echoPin, HIGH);
+      inches = microsecondsToInches(duration);
+
+      if (inches < 56 && data == 1){
+         data = 1;
+     
+      Serial.print(inches);
+      Serial.print("in, ");
+      Serial.print(data);
+      Serial.print(" data");
+      Serial.println();
+      digitalWrite(doorPin, HIGH);
+
+      delay(100);
+
+      }
+   
+      else if (inches < 56 && data !=1){
+        data = 1;
+    
+      radio.write(&data, sizeof(data)); 
+      Serial.print(inches);
+      Serial.print("in, ");
+      Serial.print(data);
+      Serial.print(" data");
+      Serial.println();
+      digitalWrite(doorPin, HIGH);
+
+      delay(100);
+
+      }
+      else if (inches >= 56 && data !=0){
+        data = 0;
+    
+      radio.write(&data, sizeof(data));
+      Serial.print(inches);
+      Serial.print("in, ");
+      Serial.print(data);
+      Serial.print(" data");
+      Serial.println();
+      digitalWrite(doorPin, LOW);
+
+      delay(100);
+
+      }
+      else{
+        data = 0;
+   
+      Serial.print(inches);
+      Serial.print("in, ");
+      Serial.print(data);
+      Serial.print(" data");
+      Serial.println();
+      digitalWrite(doorPin, LOW);
+
+      delay(100);
+      }
+  
+    }
+
+     long microsecondsToInches(long microseconds)
+    {
+      return microseconds / 74 / 2;
+    }
