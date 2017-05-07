@@ -198,7 +198,7 @@ Here is the code for the master unit. In this code, you will be able to follow a
       }
     }
 
-# PIPE 1
+# PIPE 1 CODE
 
 Here in pipe 1, the code worked with the ultrasonic sensor that send data through the RF24. Pipe 1 also included data that was sent over to another arduino to recognize if the door was open or not. This code was specifically hard coded and customized for the house in which JAAZ was demoed in. The door was approximately 4 feet away from the sensor. The code constantly was sending data through the RF transmitter and to the other micro controller that was in charge of the LCD display. 
 
@@ -297,4 +297,38 @@ Here in pipe 1, the code worked with the ultrasonic sensor that send data throug
      long microsecondsToInches(long microseconds)
     {
       return microseconds / 74 / 2;
+    }
+
+# LCD CODE
+
+Here is the code for the LCD in the JAAZ system. This code was specifically coded to display when the door was open or closed. The code received data from Pipe 1 and then displayed the appropriate information to the home owner. 
+
+
+    #include <LiquidCrystal.h>
+
+    // initialize the library with the numbers of the interface pins
+    LiquidCrystal lcd(7, 9, 5, 4, 3, 8);
+
+    int pin = 2;
+
+    void setup() {
+      Serial.begin(9600);
+      pinMode(pin, INPUT);
+      // set up the LCD's number of columns and rows: 
+      lcd.begin(16, 2);  
+    }
+
+    void loop() {
+  
+      Serial.println(digitalRead(pin));
+  
+      if (digitalRead(pin)==1 ){
+        lcd.clear();
+        lcd.print("Door Open");
+      }
+ 
+      else if (digitalRead(pin) == 0) {
+        lcd.clear();
+        lcd.print("Door Closed");
+      }
     }
