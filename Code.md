@@ -447,7 +447,7 @@ Here in Pipe 2, we coded the PR sensor to detect abnormal heat motion. This code
   
     }
 
-# PIPE 3
+# PIPE 3 CODE
 
 Here is Pipe 3 code that was responsible for an ultrasonic sensor, servo motor, and RF24 transmitter. This code was able to detect abnormal motion according to the distance picked up by the ultrasonic sensor and the angle of the servo motor. If the angle of the servo motor did not pair up with a specific range given by the ultrasonic sensor, a counter would start. If the counter would reach to a value, the code was designed to send data through the RF transmitter to the Master Unit.
 
